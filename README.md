@@ -95,7 +95,6 @@ Estudante de Ciência da Computação na **UNIESP** (previsão 2029) e Estagiár
 | **Aquarela IA** | `Exploração` | Pesquisa e conceito acadêmico sobre como a IA pode criar experiências de acessibilidade adaptativas e centradas nas pessoas. | `IA` `Pesquisa em Acessibilidade` |
 
 ### Além do Código
-- **Futevôlei** · 1º lugar no 1º Circuito Rei do Shark (2025, Feminino B+C) · 2º lugar no Circuito Rei do Shark (2026, Feminino B+C) · 3º lugar no Torneio Redinha Point (2026, Misto)
 - **Comunidade** · Engenharia acessível por padrão e mais espaço para mulheres na tecnologia
 - **Idiomas** · Português (nativo) · Inglês (avançado) · Espanhol (básico)
 
