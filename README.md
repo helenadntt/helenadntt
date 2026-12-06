@@ -1,242 +1,108 @@
 <div align="center">
 
-# Hey, I'm Helena 👋
+# Helena Trombetta
 
-### Computer Science Student · Builder · Data & AI enthusiast
+**Computer Science · Software Development Intern @ IKLI Tecnologia · João Pessoa, Brazil**
 
-<p>
-  <a href="https://helenadntt.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-6E0718?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-9E2635?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-helenadntt.vercel.app-C66B4E?style=flat-square&logo=vercel&logoColor=F6F0E7)](https://helenadntt.vercel.app)
+[![CV EN](https://img.shields.io/badge/CV-EN-A98BCB?style=flat-square&labelColor=1B1716)](https://helenadntt.vercel.app/en/cv)
+[![CV PT](https://img.shields.io/badge/CV-PT-A98BCB?style=flat-square&labelColor=1B1716)](https://helenadntt.vercel.app/pt/cv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fhelenadntt-292321?style=flat-square&labelColor=1B1716)](https://www.linkedin.com/in/helenadntt)
+[![Instagram](https://img.shields.io/badge/Instagram-%40helenadntt-292321?style=flat-square&logo=instagram&logoColor=F6F0E7&labelColor=1B1716)](https://www.instagram.com/helenadntt)
+
+[English](#english) · [Português](#português)
 
 </div>
 
 ---
 
-## 👩🏻‍💻 About me
+## English
 
-I'm **Helena**, a Computer Science student who likes to understand how things work - and, more importantly, **build things that actually work**.
+Computer Science student at **UNIESP** (expected 2029) and Software Development Intern at **IKLI Tecnologia**. I focus on **data, AI, back-end systems, and technology that adapts to people** — and I play futevôlei whenever the sand allows.
 
-I'm currently exploring the intersection between **Data, Artificial Intelligence and Backend Development**, while building a broader foundation in software engineering.
+### Now
+- **Software Development Intern** · IKLI Tecnologia — building software in a real product environment
+- **AWS Student Builder Group Leader** — leading a student community learning and building with cloud technology
+- **Director of Members** · Academic League of Assistive Technology & Accessibility
+- **Academic Monitor** · UNIESP — Differential & Integral Calculus I *(previously: Introduction to Programming with Python & Technologies for Front-End)*
+- **Class Representative** · Computer Science, UNIESP *(since the 1st semester)*
 
-I enjoy turning ideas into projects, solving problems, breaking things, fixing them, and learning something new in the process.
+### Featured Projects
 
-> *Curiosity gets me started. Building keeps me going.*
+| Project | Status | About | Stack |
+| :--- | :---: | :--- | :--- |
+| **[HELENA.EXE](https://helenadntt.vercel.app)** · [Repo](https://github.com/helenadntt/Portfolio-helenadntt) | `Live` | Bilingual interactive portfolio with 4 career modes, an interactive terminal, and a Canvas rally game. | `Next.js` `React` `TypeScript` `Tailwind CSS` `Framer Motion` `Canvas API` |
+| **Construction OS** | `Building` | Management platform centralizing finances, materials, teams, suppliers, and schedules for construction. | `Next.js` `Back-End` `Relational Data` |
+| **Aquarela IA** | `Exploration` | Academic research & concept exploring how AI can create adaptive, human-centered accessibility experiences. | `AI` `Accessibility Research` |
 
----
-
-## 🧠 What I'm into
-
-```text
-Data & Analytics        ███████████████████░░  90%
-Artificial Intelligence ██████████████████░░░  85%
-Backend Development     █████████████████░░░░  80%
-Software Engineering    ████████████████░░░░░  75%
-Databases               ████████████████░░░░░  75%
-Frontend Development    ███████████████░░░░░░  70%
-```
-
-My current interests include:
-
-* 📊 Data Analysis & Data Science
-* 🤖 Artificial Intelligence & Machine Learning
-* ⚙️ Backend Development
-* 🗄️ Databases & Data Modeling
-* 🌐 Full Stack Development
-* 🧩 Software Engineering
-* 💡 Technology applied to real-world problems
+### Beyond the Code
+- **Futevôlei** · 1st at 1º Circuito Rei do Shark (2025, Women's B+C) · 2nd at Circuito Rei do Shark (2026, Women's B+C) · 3rd at Torneio Redinha Point (2026, Mixed)
+- **Community** · Accessibility-first engineering and opening more space for women in tech
+- **Languages** · Portuguese (native) · English (advanced) · Spanish (basic)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### Languages
+**Using / Uso no dia a dia**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,html,css,nextjs" />
-</p>
+![Python](https://img.shields.io/badge/Python-292321?style=flat-square&logo=python&logoColor=F6F0E7)
+![Java](https://img.shields.io/badge/Java-292321?style=flat-square&logo=openjdk&logoColor=F6F0E7)
+![JavaScript](https://img.shields.io/badge/JavaScript-292321?style=flat-square&logo=javascript&logoColor=F6F0E7)
+![SQL](https://img.shields.io/badge/SQL-292321?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-292321?style=flat-square&logo=springboot&logoColor=F6F0E7)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-292321?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-292321?style=flat-square&logo=postgresql&logoColor=F6F0E7)
+![HTML5](https://img.shields.io/badge/HTML5-292321?style=flat-square&logo=html5&logoColor=F6F0E7)
+![CSS](https://img.shields.io/badge/CSS-292321?style=flat-square&logo=css&logoColor=F6F0E7)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-292321?style=flat-square&logo=googlecolab&logoColor=F6F0E7)
+![Git](https://img.shields.io/badge/Git-292321?style=flat-square&logo=git&logoColor=F6F0E7)
+![GitHub](https://img.shields.io/badge/GitHub-292321?style=flat-square&logo=github&logoColor=F6F0E7)
+![VS Code](https://img.shields.io/badge/VS%20Code-292321?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-292321?style=flat-square&logo=figma&logoColor=F6F0E7)
 
-### Backend & Data
+**Now Learning / Aprendendo agora**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,postgres,mysql" />
-</p>
+![Go](https://img.shields.io/badge/Go-452B48?style=flat-square&logo=go&logoColor=F6F0E7)
+![Ruby](https://img.shields.io/badge/Ruby-452B48?style=flat-square&logo=ruby&logoColor=F6F0E7)
+![Angular](https://img.shields.io/badge/Angular-452B48?style=flat-square&logo=angular&logoColor=F6F0E7)
+![React](https://img.shields.io/badge/React-452B48?style=flat-square&logo=react&logoColor=F6F0E7)
+![Next.js](https://img.shields.io/badge/Next.js-452B48?style=flat-square&logo=nextdotjs&logoColor=F6F0E7)
+![TypeScript](https://img.shields.io/badge/TypeScript-452B48?style=flat-square&logo=typescript&logoColor=F6F0E7)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-452B48?style=flat-square&logo=tailwindcss&logoColor=F6F0E7)
 
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</p>
-
----
-
-## 📚 Currently learning
-
-```text
-Java + Spring Boot
-        ↓
-REST APIs
-        ↓
-PostgreSQL + Database Design
-        ↓
-Data Analysis with Python
-        ↓
-Artificial Intelligence
-        ↓
-Software Engineering
-```
-
-I'm especially interested in understanding **what happens behind the abstraction**, rather than simply learning how to use a framework.
+**Foundations / Fundamentos:** `Data Structures` · `Algorithms` · `Programming Logic` · `OOP` · `Data Modelling` · `Software Engineering` · `HCI & Accessibility`
 
 ---
 
-## 🎓 Computer Science
+## Português
 
-I'm currently studying **Computer Science** and building my foundation through academic projects, personal projects and continuous self-study.
+Estudante de Ciência da Computação na **UNIESP** (previsão 2029) e Estagiária de Desenvolvimento na **IKLI Tecnologia**. Gosto de **dados, IA, back-end e tecnologia que se adapta às pessoas** — e jogo futevôlei sempre que a areia deixa.
 
-During my degree, I've worked with topics such as:
+### Atualmente
+- **Estagiária de Desenvolvimento** · IKLI Tecnologia — desenvolvendo software num ambiente real de produto
+- **Líder do AWS Student Builder Group** — liderando uma comunidade estudantil que aprende e constrói em nuvem
+- **Diretora de Membros** · Liga Acadêmica de Tecnologia Assistiva e Acessibilidade
+- **Monitora** · UNIESP — Cálculo Diferencial e Integral I *(anteriormente: Introdução à Programação com Python e Tecnologias para Front-End)*
+- **Representante de Turma** · Ciência da Computação, UNIESP *(desde o 1º período)*
 
-* Programming
-* Object-Oriented Programming
-* Data Structures
-* Databases
-* Web Development
-* JavaScript
-* Python
-* Software Engineering
-* Computer Networks
-* Human-Computer Interaction
-* Backend Development
-* Calculus & Mathematical Foundations
+### Projetos em Destaque
 
-I also had the opportunity to work as a **programming and web development monitor**, helping other students understand programming logic, HTML, CSS, JavaScript and Calculus.
+| Projeto | Status | Sobre | Stack |
+| :--- | :---: | :--- | :--- |
+| **[HELENA.EXE](https://helenadntt.vercel.app/pt)** · [Repo](https://github.com/helenadntt/Portfolio-helenadntt) | `No ar` | Portfólio bilíngue interativo com 4 modos de carreira, terminal interativo e mini-game em Canvas. | `Next.js` `React` `TypeScript` `Tailwind CSS` `Framer Motion` `Canvas API` |
+| **Construction OS** | `Em construção` | Plataforma de gestão de obras reunindo finanças, materiais, equipes, fornecedores e cronogramas. | `Next.js` `Back-End` `Dados Relacionais` |
+| **Aquarela IA** | `Exploração` | Pesquisa e conceito acadêmico sobre como a IA pode criar experiências de acessibilidade adaptativas e centradas nas pessoas. | `IA` `Pesquisa em Acessibilidade` |
 
-Teaching made me realize something important:
-
-> If you can explain a problem clearly, you probably understand it much better.
-
----
-
-## 💻 Featured Projects
-
-### 🏗️ Construction Management System
-
-A web + mobile system designed for construction companies.
-
-The idea is to centralize:
-
-* 💰 Financial management
-* 🧾 Invoices
-* 📦 Materials
-* 👷 Teams
-* 🤝 Suppliers
-* 📅 Project schedules
-* 📊 Dashboards & indicators
-
-With role-based access and support for situations where field teams may have limited connectivity.
-
-**Focus:** Backend · Databases · APIs · Data · Product Development
+### Além do Código
+- **Futevôlei** · 1º lugar no 1º Circuito Rei do Shark (2025, Feminino B+C) · 2º lugar no Circuito Rei do Shark (2026, Feminino B+C) · 3º lugar no Torneio Redinha Point (2026, Misto)
+- **Comunidade** · Engenharia acessível por padrão e mais espaço para mulheres na tecnologia
+- **Idiomas** · Português (nativo) · Inglês (avançado) · Espanhol (básico)
 
 ---
-
-### 🧠 AI & Data Experiments
-
-A growing collection of projects exploring the practical use of AI and data.
-
-From small experiments to larger applications, the goal is always the same:
-
-**learn → build → break → improve.**
-
----
-
-### 🎮 Programming & Interactive Projects
-
-Because not everything needs to be serious.
-
-I also enjoy creating interactive projects and experiments involving games, interfaces and creative programming.
-
-Sometimes the best way to learn a concept is to turn it into something fun.
-
----
-
-## 🧪 My learning philosophy
-
-I don't want to be someone who knows **a little bit of everything and deeply understands nothing**.
-
-At the same time, I don't want to lock myself into a single technology too early.
-
-My goal is to become a **generalist with depth**:
-
-```text
-                COMPUTER SCIENCE
-                       │
-        ┌──────────────┼──────────────┐
-        │              │              │
-       DATA            AI          SOFTWARE
-        │              │              │
-     Python        ML / APIs      Backend
-     SQL           Automation     Architecture
-     Analysis      Intelligent    Databases
-     Statistics    Systems        APIs
-```
-
-I want to understand the bigger picture while developing strong technical depth in the areas that interest me most.
-
----
-
-## 🌱 Beyond the code
-
-I'm naturally curious, so I rarely stay interested in just one thing.
-
-I like:
-
-* 🏐 Sports & movement
-* 🌊 The beach
-* 🎨 Creative projects
-* 🧠 Learning new things
-* 💻 Building ideas from scratch
-* 🤖 Exploring AI
-* 📚 Understanding how things work
-
-And yes, I probably will turn an unnecessarily complicated idea into a project just because I thought:
-
-**"What if I built this?"**
-
----
-
-## 📈 2026 → 2029
-
-My current goal is simple:
-
-**become significantly better every year.**
-
-Not just collecting technologies, but developing:
-
-* stronger problem-solving
-* better software architecture
-* deeper knowledge of data
-* practical AI skills
-* better communication
-* real-world project experience
-
-And eventually turn all of that into software that solves **actual problems for actual people**.
-
----
-
-## 🤝 Let's connect
-
-I'm always interested in meeting people who enjoy technology, learning and building things.
-
-If you're working with **Data, AI, Backend, Software Engineering or interesting tech projects**, I'd love to connect.
 
 <div align="center">
 
-### Thanks for stopping by! 🚀
-
-**Code. Learn. Build. Repeat.**
+Explore the full interactive version at **[helenadntt.vercel.app](https://helenadntt.vercel.app)**
 
 </div>
